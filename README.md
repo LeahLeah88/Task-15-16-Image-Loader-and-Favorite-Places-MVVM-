@@ -82,11 +82,13 @@ README.md — описание проектов.
 
 ### Task 15
 
-![Task15](Task15/preview.png)
+<img width="547" height="968" alt="image" src="https://github.com/user-attachments/assets/80fcfb01-7d5c-41e0-87cf-45c49db5ba96" />
+
 
 ### Task 16
 
-![Task16](Task16/preview.png)
+<img width="553" height="969" alt="image" src="https://github.com/user-attachments/assets/a8da27c4-94cb-4ca3-89fa-f295ed6ad6d8" />
+
 
 Изображения являются сгенерированными макетами
 интерфейсов.
