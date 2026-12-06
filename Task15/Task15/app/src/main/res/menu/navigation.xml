@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item android:id="@+id/navGlide" android:title="Glide" android:icon="@drawable/ic_gallery"/>
+<item android:id="@+id/navPicasso" android:title="Picasso" android:icon="@drawable/ic_gallery"/>
+<item android:id="@+id/navCoil" android:title="Coil" android:icon="@drawable/ic_gallery"/>
+</menu>
